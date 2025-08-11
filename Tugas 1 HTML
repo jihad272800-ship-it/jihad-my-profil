@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- ======================================================= -->
+    <!-- profil pribadi                      -->
+    <!-- ======================================================= -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- TUGAS 1: Ganti judul di bawah ini dengan nama lengkapmu -->
+    <title>Profil Digital - <div MUUHAMMAD="" JIHAD="" RAFIQI=""></div></title>
+</head>
+<body>
+
+    <!-- ======================================================= -->
+    <!-- BAGIAN HEADER: hello jihad      -->
+    <!-- ======================================================= -->
+    <header>
+        <!-- TUGAS 2: Isi dengan nama lengkapmu -->
+        <h1><!-- MUHAMMAD JIAHD RAFIQI --></h1>
+
+        <!-- TUGAS 3: Isi dengan jabatan atau tagline singkat (Contoh: Siswa, Calon Web Developer) -->
+        <p><!-- siswa -->siswa calon Developer</p>
+    </header>
+
+    <hr> <!-- Ini adalah tag untuk membuat garis horizontal, sebagai pemisah -->
+
+    <!-- ======================================================= -->
+    <!-- BAGIAN MAIN: Konten Utama Halaman Profil                -->
+    <!-- ======================================================= -->
+    <main>
+
+        <!-- === Bagian Tentang Saya === -->
+        <section>
+            <h2>hello saya muhammad jihad rafiqi seorang siswa di ponpes sma it hsi . Senantiasa semangat dalam untuk menjadi website Developer .</h2>
+
+            <!-- TUGAS 4:
+                1. Letakkan satu foto dirimu di dalam folder 'images'.
+                2. Ganti 'nama-file-gambar.jpg' dengan nama file fotomu yang sebenarnya.
+                3. Ganti teks 'alt' dengan deskripsi fotomu.
+            -->
+            <img src="/ft.jpg" alt="" width="200">
+
+            <!-- TUGAS 5: Tulis satu atau dua paragraf singkat tentang dirimu, minat, atau cita-citamu di sini. -->
+            <p>
+                <!-- hello saya muhammad jihad rafiqi , -->
+            </p>
+        </section>
+
+        <hr>
+
+        <!-- === Bagian Skill / Keahlian === -->
+        <!-- Menggunakan <ol> (Ordered List) karena kita ingin menampilkannya sebagai daftar bernomor (menunjukkan urutan/prioritas) -->
+        <section>
+            <h2>Skill Unggulan</h2>
+            <ol>
+                <!-- TUGAS 6: Isi 3 skill atau lebih yang kamu miliki -->
+                <li><!-- Isi dengan skill #1 -->desagn grafis canva</li>
+                <li><!-- Isi dengan skill #2 -->desagn grafis figma</li>
+                <li><!-- Isi dengan skill #3 -->fotografi & vidiografi </li>
+            </ol>
+        </section>
+
+        <hr>
+
+        <!-- === Bagian Riwayat Pendidikan === -->
+        <!-- Menggunakan <table> untuk menampilkan data yang terstruktur rapi -->
+        <section>
+            <h2>Riwayat Pendidikan</h2>
+            <table>
+                <!-- Baris untuk Judul Kolom -->
+                <tr>
+                    <th></th>
+                    <th>smp idn tahfizd boarding school purworejo</th>
+                    <th>2021-2024</th>
+                </tr>
+
+                <!-- TUGAS 7: Isi baris-baris di bawah ini dengan data riwayat pendidikanmu -->
+
+                <!-- Baris untuk data SMA -->
+                <tr>
+                    <td><!-- Contoh: SMA --></td>
+                    <td><!-- Contoh: SMA IT Daarul Fikri --></td>
+                    <td><!-- Contoh: 2024 - Sekarang --></td>
+                </tr>
+
+                <!-- Baris untuk data SMP -->
+                <tr>
+                    <td><!--  --></td>
+                    <td><!-- --></td>
+                    <td><!-- --></td>
+                </tr>
+
+            </table>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <!-- ======================================================= -->
+    <!-- BAGIAN FOOTER: Link Kontak dan Copyright                -->
+    <!-- ======================================================= -->
+    <footer>
+        <h2>Hubungi Saya</h2>
+
+        <!-- Menggunakan <ul> (Unordered List) karena urutan sosial media tidak penting -->
+        <ul>
+            <!-- TUGAS 8: Ganti '#' dengan link sosial media dan 'Nama Sosmed' dengan namanya (misal: GitHub, Instagram) -->
+            <li><a href="https://www.instagram.com/malibuuu_01/?next=%2F">instagram</a></li>
+            <li><a href="https://github.com/jihad272800-ship-it">github</a></li>
+            <li><a href="#">Nama Sosmed 3</a></li>
+        </ul>
+
+        <!-- TUGAS 9: Ganti [Nama Kamu] dengan namamu -->
+        <p>&copy; 2025 <div JIHAD=""></div>.semangat dalam belajar menjadi website Developer.</p>
+    </footer>
+
+</body>
+</html>
